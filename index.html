@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SK Food Recipes | Discover Delicious Recipes</title>
+
+    <meta name="description"
+        content="Discover delicious Indian vegetarian, non-vegetarian, sweets and beverage recipes with SK Food Recipes.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                SK <span>Food Recipes.</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#popular">Recipes</a>
+                <a href="#about">About Us</a>
+            </nav>
+
+            <a href="#categories" class="nav-button">
+                Explore Recipes →
+            </a>
+        </div>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="eyebrow">
+                    WELCOME TO SK FOOD RECIPES
+                </span>
+
+                <h1>
+                    Discover the Art of
+                    <span>Delicious Cooking.</span>
+                </h1>
+
+                <p>
+                    Explore a world of delicious recipes,
+                    traditional flavours and unforgettable
+                    cooking experiences. Find your favourite
+                    dishes and learn to cook like a chef.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#categories" class="primary-btn">
+                        Explore Recipes →
+                    </a>
+
+                    <a href="#popular" class="secondary-btn">
+                        View Popular
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>59+</h3>
+                        <p>Recipes</p>
+                    </div>
+
+                    <div>
+                        <h3>04</h3>
+                        <p>Categories</p>
+                    </div>
+
+                    <div>
+                        <h3>100%</h3>
+                        <p>Delicious</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/hero-food.png"
+                    alt="SK Food Recipes delicious food">
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section class="categories section" id="categories">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    EXPLORE OUR COLLECTION
+                </span>
+
+                <h2>Discover by Category</h2>
+
+                <p>
+                    From traditional South Indian dishes
+                    to delicious sweets and refreshing
+                    beverages, explore everything here.
+                </p>
+            </div>
+
+            <div class="category-grid">
+                <!-- VEG -->
+                <article class="category-card">
+                    <img
+                        src="images/veg/veg-category.jpeg"
+                        alt="Vegetarian recipes">
+
+                    <div class="category-info">
+                        <span>15 Recipes</span>
+                        <h3>Vegetarian</h3>
+                        <a href="#popular" data-category="Veg">
+                            Explore Collection →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- NON VEG -->
+                <article class="category-card">
+                    <img
+                        src="images/nonveg/non-veg-category.jpeg"
+                        alt="Non vegetarian recipes">
+
+                    <div class="category-info">
+                        <span>22 Recipes</span>
+                        <h3>Non-Vegetarian</h3>
+                        <a href="#popular" data-category="Non-Veg">
+                            Explore Collection →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- SWEETS -->
+                <article class="category-card">
+                    <img
+                        src="images/sweets/sweets-category.jpeg"
+                        alt="Traditional Indian sweets">
+
+                    <div class="category-info">
+                        <span>08 Recipes</span>
+                        <h3>Sweets</h3>
+                        <a href="#popular" data-category="Sweets">
+                            Explore Collection →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- BEVERAGES -->
+                <article class="category-card">
+                    <img
+                        src="images/beverages/beverages-category.jpeg"
+                        alt="Refreshing beverages">
+
+                    <div class="category-info">
+                        <span>14 Recipes</span>
+                        <h3>Beverages</h3>
+                        <a href="#popular" data-category="Beverages">
+                            Explore Collection →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= POPULAR RECIPES ================= -->
+
+    <section class="popular section" id="popular">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">
+                    HANDPICKED FOR YOU
+                </span>
+
+                <h2>Discover Delicious Recipes</h2>
+
+                <p>
+                    Find your favourite dishes and discover
+                    wonderful cooking ideas.
+                </p>
+            </div>
+
+            <!-- SEARCH, CATEGORY & FAVOURITES TOOLBAR -->
+            <div class="recipe-toolbar" aria-label="Recipe filters">
+                <div class="filter-tabs" role="tablist">
+                    <button type="button" class="filter-tab-btn active" data-filter-mode="all">
+                        All Recipes
+                    </button>
+                    <button type="button" class="filter-tab-btn" data-filter-mode="favorites">
+                        Favourites <span class="fav-count-badge" id="favCountBadge">0</span>
+                    </button>
+                </div>
+
+                <div class="recipe-controls">
+                    <input
+                        type="search"
+                        id="recipeSearch"
+                        placeholder="Search your favourite dish..."
+                        aria-label="Search recipes">
+
+                    <select
+                        id="categoryFilter"
+                        aria-label="Filter recipes by category">
+                        <option value="All">All Recipes</option>
+                        <option value="Veg">Vegetarian</option>
+                        <option value="Non-Veg">Non-Vegetarian</option>
+                        <option value="Sweets">Sweets</option>
+                        <option value="Beverages">Beverages</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- RECIPE CARDS -->
+            <div id="popularRecipes"></div>
+        </div>
+    </section>
+
+
+    <!-- ================= RECIPE DETAILS MODAL ================= -->
+
+    <div
+        class="recipe-modal"
+        id="recipeModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle">
+
+        <div class="modal-content">
+            <button
+                type="button"
+                id="closeModal"
+                class="close-modal"
+                aria-label="Close recipe details">
+                &times;
+            </button>
+
+            <img
+                id="modalImage"
+                src=""
+                alt="Recipe image">
+
+            <div class="modal-info">
+                <span id="modalCategory" class="recipe-category"></span>
+
+                <h2 id="modalTitle"></h2>
+
+                <p id="modalDescription"></p>
+
+                <div class="modal-actions">
+                    <button type="button" id="modalFavBtn" class="modal-fav-btn">
+                        ♡ Save to Favourites
+                    </button>
+                    <button type="button" id="printRecipeBtn" class="modal-print-btn">
+                        Print Recipe
+                    </button>
+                </div>
+
+                <div class="recipe-meta">
+                    <div>
+                        <span>Preparation</span>
+                        <p id="modalPrepTime">--</p>
+                    </div>
+
+                    <div>
+                        <span>Cooking</span>
+                        <p id="modalCookTime">--</p>
+                    </div>
+
+                    <div>
+                        <span>Servings</span>
+                        <p id="modalServings">--</p>
+                    </div>
+                </div>
+
+                <h3>Ingredients</h3>
+                <div id="modalIngredients"></div>
+
+                <h3>Preparation Steps</h3>
+                <div id="modalSteps"></div>
+
+                <h3>Chef Tips</h3>
+                <p id="modalTips"></p>
+
+                <h3>Serving Suggestions</h3>
+                <p id="modalServing"></p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about section" id="about">
+        <div class="container about-content">
+            <div>
+                <span class="eyebrow">
+                    OUR STORY
+                </span>
+
+                <h2>
+                    Good Food Brings Everyone Together.
+                </h2>
+            </div>
+
+            <p>
+                Welcome to SK Food Recipes!
+
+                Our goal is to bring delicious recipes
+                from different food categories into one
+                beautiful place.
+
+                Discover traditional Indian dishes,
+                explore new flavours and learn detailed
+                cooking methods with easy instructions.
+
+                From everyday meals to special sweets
+                and refreshing beverages, find your
+                favourite recipes here.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">
+                SK <span>Food Recipes.</span>
+            </a>
+
+            <p>
+                Made with love for food lovers.
+            </p>
+
+            <p class="copyright">
+                © 2026 SK Food Recipes. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="recipes.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
