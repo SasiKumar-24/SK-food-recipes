@@ -29,30 +29,30 @@ const recipes = [
     { id: 24, name: "Tandoori Chicken", category: "Non-Veg", image: "images/nonveg/Tandoori chicken.jpg" },
     { id: 25, name: "Pepper Chicken", category: "Non-Veg", image: "images/nonveg/Pepper chicken.jpg" },
     { id: 26, name: "Nattu Kozhi Kulambu", category: "Non-Veg", image: "images/nonveg/Nattu Kozhi Kulambu.jpg" },
-    { id: 27, name: "Parotta with Chicken", category: "Non-Veg", image: "images/nonveg/parotta with chicken.jpg" },
-    { id: 28, name: "Kothu Parotta", category: "Non-Veg", image: "images/nonveg/kotthu parotta.jpg" },
+    { id: 27, name: "Parotta with Chicken", category: "Non-Veg", image: "images/nonveg/Parotta with chicken.jpg" },
+    { id: 28, name: "Kothu Parotta", category: "Non-Veg", image: "images/nonveg/Kotthu parotta.jpg" },
     { id: 29, name: "Fish Fry", category: "Non-Veg", image: "images/nonveg/Fish fry.jpg" },
     { id: 30, name: "Fish Gravy", category: "Non-Veg", image: "images/nonveg/Fish gravy.jpg" },
     { id: 31, name: "Mutton Biryani", category: "Non-Veg", image: "images/nonveg/Mutton Biryani.jpg" },
     { id: 32, name: "Mutton Chukka", category: "Non-Veg", image: "images/nonveg/Mutton chukka.jpg" },
     { id: 33, name: "Mutton Gravy", category: "Non-Veg", image: "images/nonveg/Mutton gravy.jpg" },
     { id: 34, name: "Mutton Kari Dosa", category: "Non-Veg", image: "images/nonveg/Mutton Kari Dosa.jpg" },
-    { id: 35, name: "Mutton Pepper Fry", category: "Non-Veg", image: "images/nonveg/Mutton pepper fry.jpg" },
+    { id: 35, name: "Mutton Pepper Fry", category: "Non-Veg", image: "images/nonveg/Mutton Pepper Fry.jpg" },
     { id: 36, name: "Botti Fry", category: "Non-Veg", image: "images/nonveg/Botti Fry.jpg" },
     { id: 37, name: "Prawn Fry", category: "Non-Veg", image: "images/nonveg/Prawn Fry.jpg" },
 
     // SWEETS - 8
-    { id: 38, name: "Badusha", category: "Sweets", image: "images/sweets/badusha.jpg" },
+    { id: 38, name: "Badusha", category: "Sweets", image: "images/sweets/Badusha.jpg" },
     { id: 39, name: "Bread Halwa", category: "Sweets", image: "images/sweets/bread halwa.jpg" },
     { id: 40, name: "Gulab Jamun", category: "Sweets", image: "images/sweets/Gulab Jamun.jpg" },
     { id: 41, name: "Kadalai Mittai", category: "Sweets", image: "images/sweets/Kadalai mittai.jpg" },
-    { id: 42, name: "Mothichoor Laddu", category: "Sweets", image: "images/sweets/mothy Laddu.jpg" },
+    { id: 42, name: "Mothichoor Laddu", category: "Sweets", image: "images/sweets/Mothy Laddu.jpg" },
     { id: 43, name: "Mysore Pak", category: "Sweets", image: "images/sweets/Mysorepak.jpg" },
     { id: 44, name: "Rasgulla", category: "Sweets", image: "images/sweets/Rasgulla.jpg" },
     { id: 45, name: "Wheat Halwa", category: "Sweets", image: "images/sweets/Wheat halwa.jpg" },
 
     // BEVERAGES - 14
-    { id: 46, name: "Apple Juice", category: "Beverages", image: "images/beverages/Apple juice.jpg" },
+    { id: 46, name: "Apple Juice", category: "Beverages", image: "images/beverages/Apple Juice.jpg" },
     { id: 47, name: "Orange Juice", category: "Beverages", image: "images/beverages/Orange juice.jpg" },
     { id: 48, name: "Pomegranate Juice", category: "Beverages", image: "images/beverages/Pomegranate Juice.jpg" },
     { id: 49, name: "Grape Juice", category: "Beverages", image: "images/beverages/Grape juice.jpg" },
@@ -64,7 +64,7 @@ const recipes = [
     { id: 55, name: "Horlicks", category: "Beverages", image: "images/beverages/Horlicks.jpg" },
     { id: 56, name: "Oreo Milkshake", category: "Beverages", image: "images/beverages/Oreo milkshake.jpg" },
     { id: 57, name: "Hot Chocolate", category: "Beverages", image: "images/beverages/Hot Chocolate.jpg" },
-    { id: 58, name: "Cappuccino", category: "Beverages", image: "images/beverages/cappuccino.jpg" },
+    { id: 58, name: "Cappuccino", category: "Beverages", image: "images/beverages/Cappuccino.jpg" },
     { id: 59, name: "Caffe Mocha", category: "Beverages", image: "images/beverages/Caffe Mocha.jpg" }
 ];
 
